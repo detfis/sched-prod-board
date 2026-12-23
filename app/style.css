@@ -2,10 +2,17 @@ body { margin: 0; font: 15px/1.4 system-ui, sans-serif; color: #1d1d1f; backgrou
 header, main, footer { padding: 12px 24px; }
 h1 { margin: 0; font-size: 22px; }
 .sub { margin: 2px 0 0; color: #666; }
+.loader, .empty { padding: 16px 12px; color: #555; max-width: 960px; }
 .list { list-style: none; margin: 0; padding: 0; max-width: 960px; }
-.row { display: grid; grid-template-columns: 90px 50px 1fr 200px auto; gap: 12px; align-items: center; min-height: 44px; padding: 0 12px; border-bottom: 1px solid #e5e5e5; background: #fff; }
-.row .id { font-family: ui-monospace, monospace; }
+.row { display: grid; grid-template-columns: 90px 50px 1fr 165px 84px; gap: 12px; align-items: center; min-height: 44px; padding: 6px 12px; border-bottom: 1px solid #e5e5e5; background: #fff; }
+.row .id { font-family: ui-monospace, monospace; font-weight: 600; }
 .row.sev1 .sev { color: #b00020; font-weight: 600; }
-.row.sev2 .sev { color: #a15c00; }
-.row time { color: #555; font-variant-numeric: tabular-nums; }
+.row.sev2 .sev { color: #a15c00; font-weight: 600; }
+.row.sev3 .sev { color: #555; }
+.row time { color: #555; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ack-btn { font: inherit; font-size: 13px; font-weight: 600; padding: 5px 12px; border: 1px solid #c5c5c7; border-radius: 6px; background: #fff; color: #1d1d1f; cursor: pointer; }
+.ack-btn:hover:not(:disabled) { background: #f0f0f2; border-color: #999; }
+.ack-btn:disabled { opacity: 0.6; cursor: wait; }
+.acked { display: inline-block; font-size: 13px; font-weight: 600; padding: 5px 10px; border-radius: 6px; background: #e8f5e9; color: #1b5e20; text-align: center; }
 footer { color: #777; font-size: 13px; }
+.build-sha { font-family: ui-monospace, monospace; }
