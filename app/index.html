@@ -17,6 +17,17 @@
       <div data-testid="loader" class="loader" role="status" aria-live="polite">Loading incidents…</div>
       <ul data-testid="incident-list" class="list"></ul>
     </main>
+    <dialog data-testid="confirm" aria-labelledby="confirm-title" class="confirm-dialog">
+      <h1 id="confirm-title" class="confirm-title">Confirm incident ack</h1>
+      <p class="confirm-body">
+        Acknowledge <strong data-role="confirm-id" class="confirm-id"></strong>?
+      </p>
+      <p data-role="confirm-summary" class="confirm-summary"></p>
+      <form method="dialog" class="confirm-actions">
+        <button type="submit" value="cancel" data-testid="confirm-cancel" class="btn-secondary" autofocus>Cancel</button>
+        <button type="submit" value="ack" data-testid="confirm-ack" class="btn-primary">Confirm Ack</button>
+      </form>
+    </dialog>
     <footer>sched-prod incident board · build <span data-testid="build-sha" class="build-sha">__BUILD_SHA__</span></footer>
   </body>
 </html>
